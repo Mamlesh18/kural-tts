@@ -61,6 +61,7 @@ See [docs/frontend.md](docs/frontend.md) and [docs/g2p.md](docs/g2p.md) for deta
 | [recording/README.md](recording/README.md) | Sentence pools, studio setup, session workflow |
 | [docs/frontend.md](docs/frontend.md), [docs/g2p.md](docs/g2p.md) | Text normalization, Tanglish, pronunciation |
 | [docs/voice-agents.md](docs/voice-agents.md) | In-process streaming, LiveKit plugin, local server |
+| [docs/learn/](docs/learn/README.md) | **Learning guide**: how TTS works, from data to deployment, plus interview questions |
 
 ## Repository layout
 
